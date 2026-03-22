@@ -46,6 +46,7 @@
 !/adguardhome/
 !/novita/
 !/ollama/
+!/comfyui/
 
 # Step 5: Inside each software dir, ignore everything (including dotfiles)
 /gimp/*
@@ -78,6 +79,8 @@
 /adguardhome/.*
 /ollama/*
 /ollama/.*
+/comfyui/*
+/comfyui/.*
 
 # Step 6: ...except agent-harness/
 !/gimp/agent-harness/
@@ -96,6 +99,7 @@
 !/adguardhome/agent-harness/
 !/novita/agent-harness/
 !/ollama/agent-harness/
+!/comfyui/agent-harness/
 
 # Step 7: Ignore build artifacts within allowed dirs
 **/__pycache__/
